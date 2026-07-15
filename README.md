@@ -17,6 +17,9 @@ CONCURRENCY_SLOT_ID=
 
 `CONCURRENCY_SLOT_ID` is only needed when running the concurrency test.
 
+When the application starts with an empty `slots` collection, it automatically
+creates five default slots. Existing slots and bookings are never overwritten.
+
 ## API endpoints
 
 | Method | Endpoint               | Description                             |
