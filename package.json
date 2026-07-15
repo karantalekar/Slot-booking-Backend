@@ -7,12 +7,13 @@
   "scripts": {
     "dev": "tsx src/server.ts",
     "build": "tsc",
+    "postinstall": "npm run build",
     "start": "node dist/server.js",
     "seed": "tsx src/scripts/seed.ts",
     "test:concurrency": "tsx src/scripts/concurrency-test.ts"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "24.x"
   },
   "dependencies": {
     "cors": "^2.8.5",

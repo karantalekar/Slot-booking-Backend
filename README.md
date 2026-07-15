@@ -36,9 +36,9 @@ npm start                # Run the compiled API
 
 ## Deploy to Render with MongoDB Atlas
 
-The included `render.yaml` defines a Render web service. It installs locked
-dependencies, builds the TypeScript application, starts the compiled server,
-and uses `/health` for health checks.
+The included `render.yaml` defines a Render web service. Installing dependencies
+also builds the TypeScript application through the `postinstall` script. Render
+then starts the compiled server and uses `/health` for health checks.
 
 ### 1. Create the Atlas database
 
